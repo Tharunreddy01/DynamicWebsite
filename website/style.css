@@ -1,0 +1,5 @@
+cat <<EOF > style.css
+body { background: #eef; font-family: Arial; }
+h1 { color: blue; }
+EOF
+
